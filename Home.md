@@ -32,15 +32,19 @@ Selanjutnya buka browser, tampilannya seperti dibawah
 ![ii](https://user-images.githubusercontent.com/43957413/79877901-01f26b00-8417-11ea-84b8-ad6980f1d512.png)
 
 Lalu mengkonversikan data JSON menjadi Array PHP. Mengupdate Visin.php seperti gambar pada tutorial. 
-gambar
+![jj](https://user-images.githubusercontent.com/43957413/79878282-762d0e80-8417-11ea-9946-c4ebe179089f.png)
+
 Menentukan layout visualisasi, mengupdate file visin.php seperti gambar pada tutorial
-gambar
+![kk](https://user-images.githubusercontent.com/43957413/79878295-7a592c00-8417-11ea-9e7a-c1f79f617edb.png)
+
 Memvisualkan dengan google charts. Pada file controller-Visin.php seperti gambar dibawah
-gambar
+![ll](https://user-images.githubusercontent.com/43957413/79878315-7e854980-8417-11ea-8de8-c1d7c277470e.png)
+
 Dan selanjutnya pada file view-visin.php seperti digambar
-gambar
+![mm](https://user-images.githubusercontent.com/43957413/79878356-8a710b80-8417-11ea-979f-911e82cf2f71.png)
+
 Kalau dijalankan di browser akan seperti dibawah ini
-gambar
+![nn](https://user-images.githubusercontent.com/43957413/79878379-8f35bf80-8417-11ea-9c36-b23c588ffdab.png)
 Selanjutnya penjualan berdasarkan sales, mengupdate file Visin.php yang berada pada controller
 gambar
 Dan file visin.php yang berada pada view
