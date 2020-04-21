@@ -19,14 +19,18 @@ Pada bagian welcome di ganti menjadi ‘visin’
 
 Mengistall google charts
 Pada file application-view-visin.php di update seperti gambar yang ada di tutorial. Lalu mengakses dengan cara localhost/visin-gcharts setelah itu akan muncul tampilan seperti dibawah
-gambar
+![ff](https://user-images.githubusercontent.com/43957413/79877824-ee470480-8416-11ea-926d-4d36182e4ba4.png)
+
 Menyiapkan data dalam bentuk file JSON
 Mengambil file JSON pada github yang sudah disediakan lalu mendownload file tersebut dalam bentuk zib lalu di extract kemudian membuuat file baru dalam visin-gcharts dengan nama assets setelah itu file JSON dipindah ke dalam file assets yang telah dibuat.
-gambar
+![gg](https://user-images.githubusercontent.com/43957413/79877851-f4d57c00-8416-11ea-88c2-fc60331ba967.png)
+
 Setelah itu mengupdate atau merubah file Visin.php yang berada dalam controller seperti gambar yang ada di tutorial
-gambar
+![hh](https://user-images.githubusercontent.com/43957413/79877878-facb5d00-8416-11ea-8a5b-e1ab756a3e72.png)
+
 Selanjutnya buka browser, tampilannya seperti dibawah
-gamabra
+![ii](https://user-images.githubusercontent.com/43957413/79877901-01f26b00-8417-11ea-84b8-ad6980f1d512.png)
+
 Lalu mengkonversikan data JSON menjadi Array PHP. Mengupdate Visin.php seperti gambar pada tutorial. 
 gambar
 Menentukan layout visualisasi, mengupdate file visin.php seperti gambar pada tutorial
