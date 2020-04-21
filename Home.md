@@ -72,3 +72,5 @@ Dan update file visin.php pada views
 Hasilnya seperti dibawah
 ![xx](https://user-images.githubusercontent.com/43957413/79879849-6dd5d300-8419-11ea-883b-0379a4c07efd.png)
 
+Tampilan 
+
