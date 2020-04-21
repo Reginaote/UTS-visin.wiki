@@ -5,21 +5,21 @@ Mengistall Codeigniter pada website resmi yang sudah disediakan seperti ini. Pil
 ![aa](https://user-images.githubusercontent.com/43957413/79876991-e470d180-8415-11ea-8b83-a0281f30a051.png)
 
 Mengistall Uikit pada website resmi lalu di extract kemudian membuat folder vendor pada proyek Codeigniter, kemudian didalam file Uikit terdapat folder CSS dan JS, kedua folder tersebuat yang akan dipindahkan ke dalam folder vendor.
-![bb](https://user-images.githubusercontent.com/43957413/79877033-f2beed80-8415-11ea-8472-85707f6fe9f3.png)
+
+![bb](https://user-images.githubusercontent.com/43957413/79877033-f2beed80-8415-11ea-8472-85707f6fe9f3.png)![cc](https://user-images.githubusercontent.com/43957413/79877063-fe121900-8415-11ea-8289-4e21edb94144.png)
 
 Setelah itu buka file application-config-autoload.php. pada kode $autoload[‘helper’]=array() diganti menjadi $autoload[‘helper’]=array(url).
 Lalu buatlah file pada application-views dengan nama visin.php dan isi kode seperti yang ada di tutorial 
-![cc](https://user-images.githubusercontent.com/43957413/79877063-fe121900-8415-11ea-8289-4e21edb94144.png)
-
-buatlah file pada application-controller dengan nama Visin.php dan isi kode seperti yang ada di tutorial
 ![dd](https://user-images.githubusercontent.com/43957413/79877092-05d1bd80-8416-11ea-82fd-646aa796ea76.png)
 
+buatlah file pada application-controller dengan nama Visin.php dan isi kode seperti yang ada di tutorial
+![ee](https://user-images.githubusercontent.com/43957413/79877128-0ec28f00-8416-11ea-8ec8-3410c69a848a.png)
 Lalu update file pada application-config-router.php, pada kode $route[‘default_controller’] = ‘welcome’;
 Pada bagian welcome di ganti menjadi ‘visin’
 
 Mengistall google charts
 Pada file application-view-visin.php di update seperti gambar yang ada di tutorial. Lalu mengakses dengan cara localhost/visin-gcharts setelah itu akan muncul tampilan seperti dibawah
-![ee](https://user-images.githubusercontent.com/43957413/79877128-0ec28f00-8416-11ea-8ec8-3410c69a848a.png)
+gambar
 Menyiapkan data dalam bentuk file JSON
 Mengambil file JSON pada github yang sudah disediakan lalu mendownload file tersebut dalam bentuk zib lalu di extract kemudian membuuat file baru dalam visin-gcharts dengan nama assets setelah itu file JSON dipindah ke dalam file assets yang telah dibuat.
 gambar
