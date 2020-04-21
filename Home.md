@@ -1,0 +1,54 @@
+Visualisasi data menggunakan Codeigniter, uikit dan Google Charts
+Ada 3 framework yaitu Codeigniter Uikit dan Google Charts
+
+Mengistall Codeigniter pada website resmi yang sudah disediakan seperti ini. Pilihlah Codeigniter 3.1.11 kemudian didownload. Setelah terdownload extract file tersebut lalu memindahkan ke htdocs xampp dan mengganti nama menjadi visin-gcharts
+gambar
+Mengistall Uikit pada website resmi lalu di extract kemudian membuat folder vendor pada proyek Codeigniter, kemudian didalam file Uikit terdapat folder CSS dan JS, kedua folder tersebuat yang akan dipindahkan ke dalam folder vendor.
+gambar
+Setelah itu buka file application-config-autoload.php. pada kode $autoload[‘helper’]=array() diganti menjadi $autoload[‘helper’]=array(url).
+Lalu buatlah file pada application-views dengan nama visin.php dan isi kode seperti yang ada di tutorial 
+gambar
+buatlah file pada application-controller dengan nama Visin.php dan isi kode seperti yang ada di tutorial
+gambar
+Lalu update file pada application-config-router.php, pada kode $route[‘default_controller’] = ‘welcome’;
+Pada bagian welcome di ganti menjadi ‘visin’
+
+Mengistall google charts
+Pada file application-view-visin.php di update seperti gambar yang ada di tutorial. Lalu mengakses dengan cara localhost/visin-gcharts setelah itu akan muncul tampilan seperti dibawah
+gambar
+Menyiapkan data dalam bentuk file JSON
+Mengambil file JSON pada github yang sudah disediakan lalu mendownload file tersebut dalam bentuk zib lalu di extract kemudian membuuat file baru dalam visin-gcharts dengan nama assets setelah itu file JSON dipindah ke dalam file assets yang telah dibuat.
+gambar
+Setelah itu mengupdate atau merubah file Visin.php yang berada dalam controller seperti gambar yang ada di tutorial
+gambar
+Selanjutnya buka browser, tampilannya seperti dibawah
+gamabra
+Lalu mengkonversikan data JSON menjadi Array PHP. Mengupdate Visin.php seperti gambar pada tutorial. 
+gambar
+Menentukan layout visualisasi, mengupdate file visin.php seperti gambar pada tutorial
+gambar
+Memvisualkan dengan google charts. Pada file controller-Visin.php seperti gambar dibawah
+gambar
+Dan selanjutnya pada file view-visin.php seperti digambar
+gambar
+Kalau dijalankan di browser akan seperti dibawah ini
+gambar
+Selanjutnya penjualan berdasarkan sales, mengupdate file Visin.php yang berada pada controller
+gambar
+Dan file visin.php yang berada pada view
+gambar
+Lalu hasilnya seperti digambar
+gambar
+Selanjutnya data penjualan berdasarkan produk. Mengupdate file Visin.php yang berada pada controller
+gambar
+Dan file visin.php yang ada di views
+gambar
+Hasilnya seperti dibawah
+gambar
+Data penjualan berdasarkan bulan ditahun tertentu, mengupdate file Visin.php pada controller
+gambar
+Dan update file visin.php pada views
+gambar
+Hasilnya seperti dibawah
+gambar
+
