@@ -61,11 +61,14 @@ Selanjutnya data penjualan berdasarkan produk. Mengupdate file Visin.php yang be
 Dan file visin.php yang ada di views
 ![tt](https://user-images.githubusercontent.com/43957413/79879467-e8522300-8418-11ea-92d0-7c88e2d016a3.png)
 Hasilnya seperti dibawah
-gambar
+![uu](https://user-images.githubusercontent.com/43957413/79879830-67dff200-8419-11ea-91b1-808936413a29.png)
+
 Data penjualan berdasarkan bulan ditahun tertentu, mengupdate file Visin.php pada controller
-gambar
+![vv](https://user-images.githubusercontent.com/43957413/79879837-69111f00-8419-11ea-9f86-2d758d6f8321.png)
+
 Dan update file visin.php pada views
-gambar
+![ww](https://user-images.githubusercontent.com/43957413/79879839-69a9b580-8419-11ea-82b7-7c6c928337f3.png)
+
 Hasilnya seperti dibawah
-gambar
+![xx](https://user-images.githubusercontent.com/43957413/79879849-6dd5d300-8419-11ea-883b-0379a4c07efd.png)
 
