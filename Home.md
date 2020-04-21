@@ -44,17 +44,22 @@ Dan selanjutnya pada file view-visin.php seperti digambar
 ![nn](https://user-images.githubusercontent.com/43957413/79878379-8f35bf80-8417-11ea-9c36-b23c588ffdab.png)
 
 Kalau dijalankan di browser akan seperti dibawah ini
-gambar
+![oo](https://user-images.githubusercontent.com/43957413/79879355-c5c00a00-8418-11ea-9fc5-b4417ab9c5d6.png)
+
 Selanjutnya penjualan berdasarkan sales, mengupdate file Visin.php yang berada pada controller
-gambar
+![pp](https://user-images.githubusercontent.com/43957413/79879368-c8226400-8418-11ea-90d2-9e6960c4bd68.png)
+
 Dan file visin.php yang berada pada view
-gambar
+![qq](https://user-images.githubusercontent.com/43957413/79879386-cce71800-8418-11ea-93eb-ff58251e4625.png)
+
 Lalu hasilnya seperti digambar
-gambar
+![rr](https://user-images.githubusercontent.com/43957413/79879396-ceb0db80-8418-11ea-9306-3304f519c14a.png)
+
 Selanjutnya data penjualan berdasarkan produk. Mengupdate file Visin.php yang berada pada controller
-gambar
+![ss](https://user-images.githubusercontent.com/43957413/79879417-d5d7e980-8418-11ea-9b01-a5981ee6d657.png)
+
 Dan file visin.php yang ada di views
-gambar
+![tt](https://user-images.githubusercontent.com/43957413/79879467-e8522300-8418-11ea-92d0-7c88e2d016a3.png)
 Hasilnya seperti dibawah
 gambar
 Data penjualan berdasarkan bulan ditahun tertentu, mengupdate file Visin.php pada controller
