@@ -73,4 +73,6 @@ Hasilnya seperti dibawah
 ![xx](https://user-images.githubusercontent.com/43957413/79879849-6dd5d300-8419-11ea-883b-0379a4c07efd.png)
 
 Tampilan 
+![yy](https://user-images.githubusercontent.com/43957413/79881392-513a9a80-841b-11ea-8c58-1987a5d77cec.png)
+![zz](https://user-images.githubusercontent.com/43957413/79881367-497af600-841b-11ea-9f09-c29a0ba5c1a4.png)
 
